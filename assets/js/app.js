@@ -1,30 +1,20 @@
 const personajes = [
-  {
-    id: 1,
-    nombre: "Frieren",
-    imagen: "https://i.pinimg.com/736x/f5/70/44/f57044afc5acd506cbc80540ed1125d8.jpg",
-  },
-  {
-    id: 2,
-    nombre: "Himmel",
-    imagen: "https://i.pinimg.com/736x/14/bf/2f/14bf2f7e22a098e48c12d6931ed9b9db.jpg",
-  },
-  {
-    id: 3,
-    nombre: "Heiter",
-    imagen: "https://i.pinimg.com/736x/a1/db/09/a1db090b0cfedb59f7aff8dde3bdc762.jpg",
-  },
-  {
-    id: 4,
-    nombre: "Eisen ",
-    imagen: "https://i.pinimg.com/736x/88/fa/47/88fa473abfdd3aa3ff90958b1530f79f.jpg",
-  },
-  {
-    id: 5,
-    nombre: "Denken",
-    imagen: "https://i.pinimg.com/736x/45/ee/be/45eebe84da41d1a9207260049ee4fc43.jpg",
-  },
-];
+{ id: 1, 
+nombre: "A-Bomb",
+ imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/1-a-bomb.jpg" },
+{ id: 2, 
+nombre: "Abe Sapien",
+imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/2-abe-sapien.jpg"},
+{ id: 3, 
+nombre: "Abin Sur",
+imagen: "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/3-abin-sur.jpg"},
+{ id: 4, 
+nombre: "Abomination",
+imagen: "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/4-abomination.jpg"},
+{ id: 5, 
+nombre: "Abraxas", 
+imagen: "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/5-abraxas.jpg"},
+]
 
 const contendorPersonajes = document.querySelector("#contendorPersonajes");
 
@@ -32,18 +22,18 @@ const renderizarPersonajes = (arregloPersonaje) => {
 
   arregloPersonaje.forEach((personaje) => {
     contendorPersonajes.innerHTML += `
-<div class="col-3">
+<div class="col-md-4">
   <div class="card" style="width: 18rem">
     <img
       src="${personaje.imagen}"
       class="card-img-top"
-      alt="imagen de sou sou no frieren"
-      style="height: 150px; object-fit: contain;"
+      alt="..."
+      style="height: 300px; object-fit: contain;"
     />
 
     <div class="card-body">
       <h5 class="card-title">${personaje.nombre}</h5>
-      <a href="#" class="btn btn-primary">Go somewhere</a>
+      <a href="#" class="btn btn-danger">Eliminar</a>
     </div>
   </div>
 </div>
