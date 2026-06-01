@@ -44,8 +44,26 @@ const renderizarPersonajes = (arregloPersonaje) => {
 
 renderizarPersonajes(personajes)
 
+console.log(personajes);
 
 const formHeroe = document.querySelector("#formSuperheroe")
 
 const nuevoNombre = document.querySelector("#nuevoNombre")
 const nuevaImagen = document.querySelector("#nuevaImagen")
+
+formHeroe.addEventListener("submit", (e) => {
+
+  e.preventDefault()
+
+  const nuevoPersonaje = {
+    id: personajes.length +1,
+    nombre: nuevoNombre.value,
+    imagen: nuevaImagen.value,
+  }
+
+  personajes.push(nuevoPersonaje)
+
+  console.log(personajes);
+
+  renderizarPersonajes(personajes)
+})
