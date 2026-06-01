@@ -24,7 +24,7 @@ const renderizarPersonajes = (arregloPersonaje) => {
     
     contendorPersonajes.innerHTML += `
 <div class="col-md-4">
-  <div class="card" style="width: 18rem">
+  <div class="card align-items-center " style="width: 18rem">
     <img
       src="${personaje.imagen}"
       class="card-img-top"
@@ -46,6 +46,7 @@ renderizarPersonajes(personajes)
 
 console.log(personajes);
 
+
 const formHeroe = document.querySelector("#formSuperheroe")
 
 const nuevoNombre = document.querySelector("#nuevoNombre")
@@ -61,9 +62,12 @@ formHeroe.addEventListener("submit", (e) => {
     imagen: nuevaImagen.value,
   }
 
+
+  contendorPersonajes.innerHTML = " ";
+
   personajes.push(nuevoPersonaje)
 
-  console.log(personajes);
+
 
   renderizarPersonajes(personajes)
 })
