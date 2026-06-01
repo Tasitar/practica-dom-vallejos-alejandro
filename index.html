@@ -20,10 +20,11 @@
     </nav>
 
     <main>
-    <div class=" w-50">
+    <div class=" container w-50">
       <div class="mb-3">
         <h4>agrega tu heroe</h4>
-        <label for="exampleFormControlInput1" class="form-label"
+        <form id="formSuperheroe">
+        <label id="nuevoNombre" for="exampleFormControlInput1" class="form-label"
           >Nombre del Heroe</label
         >
         <input
@@ -34,13 +35,15 @@
         />
       </div>
       <div class="mb-3">
-        <label for="exampleFormControlTextarea1" class="form-label"
+        <label id="nuevaImagen" for="exampleFormControlTextarea1" class="form-label"
           >Coloca la URL de la imagen</label
         >
         <input  
         class="form-control"
         id="exampleFormControlTextarea1"
         rows="3" type="url" name="">
+        <button type="submit" class="btn btn-primary">Agregar Heroe</button>
+        </form>
       </div>
     </div>
 

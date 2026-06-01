@@ -21,6 +21,7 @@ const contendorPersonajes = document.querySelector("#contendorPersonajes");
 const renderizarPersonajes = (arregloPersonaje) => {
 
   arregloPersonaje.forEach((personaje) => {
+    
     contendorPersonajes.innerHTML += `
 <div class="col-md-4">
   <div class="card" style="width: 18rem">
@@ -42,3 +43,9 @@ const renderizarPersonajes = (arregloPersonaje) => {
 };
 
 renderizarPersonajes(personajes)
+
+
+const formHeroe = document.querySelector("#formSuperheroe")
+
+const nuevoNombre = document.querySelector("#nuevoNombre")
+const nuevaImagen = document.querySelector("#nuevaImagen")
