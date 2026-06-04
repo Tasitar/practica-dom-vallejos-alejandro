@@ -34,7 +34,7 @@ const renderizarPersonajes = (arregloPersonaje) => {
 
     <div class="card-body">
       <h5 class="card-title">${personaje.nombre}</h5>
-      <a href="#" class="btn btn-danger">Eliminar</a>
+      <a href="#" class=" btn-eliminar btn btn-danger">Eliminar</a>
     </div>
   </div>
 </div>
@@ -71,3 +71,11 @@ formHeroe.addEventListener("submit", (e) => {
 
   renderizarPersonajes(personajes)
 })
+
+
+
+contendorPersonajes.addEventListener("click"), (e) => {
+  if (e.target.classlist.contains(btn-eliminar)){
+    const contenedorMasCercano = e.target.closest("col-md-4")
+  }
+}
