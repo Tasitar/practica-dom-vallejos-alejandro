@@ -16,6 +16,9 @@ nombre: "Abraxas",
 imagen: "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/5-abraxas.jpg"},
 ]
 
+let nuevoArrayPersonajes = [...personajes]
+
+
 const contendorPersonajes = document.querySelector("#contendorPersonajes");
 
 const renderizarPersonajes = (arregloPersonaje) => {
@@ -23,7 +26,7 @@ const renderizarPersonajes = (arregloPersonaje) => {
   arregloPersonaje.forEach((personaje) => {
     
     contendorPersonajes.innerHTML += `
-<div class="col-md-4">
+<div class="col-md-4" data-id=${personaje.id}>
   <div class="card align-items-center " style="width: 18rem">
     <img
       src="${personaje.imagen}"
@@ -74,8 +77,22 @@ formHeroe.addEventListener("submit", (e) => {
 
 
 
-contendorPersonajes.addEventListener("click"), (e) => {
-  if (e.target.classlist.contains(btn-eliminar)){
-    const contenedorMasCercano = e.target.closest("col-md-4")
+contendorPersonajes.addEventListener("click", (e) => {
+
+  if (e.target.classList.contains("btn-eliminar")){
+
+    const contenedorMasCercano = e.target.closest(".col-md-4")
+    const idDelPersonaje = Number(contenedorMasCercano.dataset.id)
+
+    nuevoArrayPersonajes = nuevoArrayPersonajes.filter(personaje => {
+
+      return personaje.id !== idDelPersonaje
+    })
+      contendorPersonajes.innerHTML = "";
+
+      renderizarPersonajes(nuevoArrayPersonajes)
+
   }
-}
+});
+
+
