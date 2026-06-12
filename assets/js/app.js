@@ -65,14 +65,16 @@ formHeroe.addEventListener("submit", (e) => {
     imagen: nuevaImagen.value,
   }
 
+  console.log(nuevoPersonaje);
+
 
   contendorPersonajes.innerHTML = " ";
 
-  personajes.push(nuevoPersonaje)
+  nuevoArrayPersonajes.push(nuevoPersonaje)
 
 
 
-  renderizarPersonajes(personajes)
+    renderizarPersonajes(nuevoArrayPersonajes)
 })
 
 
